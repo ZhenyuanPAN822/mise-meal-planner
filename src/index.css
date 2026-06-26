@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base { html { scroll-behavior: smooth; } body { @apply bg-paper text-ink antialiased font-sans; } ::selection { @apply bg-terra-100 text-terra-dark; } }
+@layer utilities { .font-display { font-family: 'DM Serif Display', serif; } .lift { transition: transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s; } .lift:hover { transform: translateY(-5px); } .reveal { animation: fadeUp .7s cubic-bezier(.2,.7,.2,1) both; } }
